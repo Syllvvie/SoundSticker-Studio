@@ -1,0 +1,17 @@
+{
+  "name": "soundsticker-studio",
+  "version": "1.2.1",
+  "private": true,
+  "description": "Local editor for WhatsApp sound stickers",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.0.0-rc13",
+    "wa-sound-sticker": "file:vendor/wa-sound-sticker",
+    "express": "^5.1.0",
+    "multer": "^2.0.2",
+    "qrcode": "^1.5.4"
+  }
+}

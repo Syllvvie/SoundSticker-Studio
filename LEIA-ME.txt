@@ -1,0 +1,4 @@
+SoundSticker Studio
+Consulte README.md para instalação, uso, limitações e créditos.
+No Windows, execute INICIAR.bat após instalar Node.js 22+, Git, FFmpeg e FFprobe.
+Nunca publique a pasta auth/ ou arquivos de sessão, logs e mídia privada.
